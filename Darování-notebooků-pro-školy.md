@@ -2,7 +2,7 @@ Máte doma či ve firmě notebook mladší 10 let, který nevyužíváte? Může
 
 Nabízím zajištění techické stránky, tj. „revitalizaci“ notebooku, při zachování bezpečnosti Vašich dat, případně i další předání škole.
 
-(Prohlédněte si, co mi prošlo rukama)[Hotovo]
+[Prohlédněte si, co mi prošlo rukama](Hotovo)
 
 # Je můj notebook ještě k něčemu?
 
