@@ -10,7 +10,7 @@ https://github.com/eudoxos/skoly/wiki/Hotovo[Prohlédněte si, co mi už prošlo
 
 ## Co vadí
 
-* Zásadní poškození „železa“ (rozbitý display ap.);
+* zásadní poškození „železa“ (rozbitý display, vykoupaný notebook, který se ani nezapne ap.)
 
 ## Co nevadí
 
@@ -52,5 +52,6 @@ Kontaktujte mě prosím mailem na notebook@doxos.eu; v mailu uveďte model noteb
 
 Domluvíme si, kde a jak si notebook předat; když mi ho přivezete do Modřan, bude to nejlepší.
 
+# Co škola dostane?
 
-Apple: MacBooky nejsou pro tento typ revitalizací nejsou kvůli uzavřenému hardware vhodné (nebo to neumím :) ).
+Na notebooku bude Linux (konkrétně kUbuntu 20.04). Je zdarma a legálně, má dobrou podporu hardware a běhá svižně i na starších strojích. Jeho součástí je https://cs.libreoffice.org/[LibreOffice], speciálně pro školy instalujeme ještě Teams a Zoom. Vše je v češtině.
