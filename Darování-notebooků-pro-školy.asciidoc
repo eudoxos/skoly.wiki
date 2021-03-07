@@ -54,4 +54,4 @@ Domluvíme si, kde a jak si notebook předat; když mi ho přivezete do Modřan,
 
 # Co škola dostane?
 
-Na notebooku bude Linux (konkrétně kUbuntu 20.04). Je zdarma a legálně, má dobrou podporu hardware a běhá svižně i na starších strojích. Jeho součástí je https://cs.libreoffice.org/[LibreOffice], speciálně pro školy instalujeme ještě Teams a Zoom. Vše je v češtině.
+Na notebooku bude Linux (konkrétně kUbuntu 20.04). Je zdarma a legálně, má dobrou podporu hardware a běhá svižně i na starších strojích. Jeho součástí je https://cs.libreoffice.org/[LibreOffice] a https://www.ubuntu.cz/desktop/vlastnosti/[spousta dalšího software], speciálně pro školy instalujeme ještě Microsoft Teams a Zoom. Vše je v češtině.
