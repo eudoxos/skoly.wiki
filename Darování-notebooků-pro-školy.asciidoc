@@ -46,12 +46,13 @@ Obvyklé náklady na revitalizaci notebooku jsou cca 500Kč na nový disk (je-li
 
 Pokud mi na tyto náklady přispějete, budu to prima, není to však nutné — i v takovém případě bude na konci někde spokojený žák s vlasním notebookem.
 
+# Co škola dostane?
+
+Na notebooku bude Linux (konkrétně kUbuntu 20.04). Je zdarma a legálně, má dobrou podporu hardware a běhá svižně i na starších strojích. Jeho součástí je https://cs.libreoffice.org/[LibreOffice] a https://www.ubuntu.cz/desktop/vlastnosti/[spousta dalšího software], speciálně pro školy instalujeme ještě Microsoft Teams a Zoom. Vše je v češtině.
+
 # Jdu do toho, co dál?
 
 Kontaktujte mě prosím mailem na notebook@doxos.eu; v mailu uveďte model notebooku (popř. vyfoťte notebook shora a nálepky ze spodní strany, kde bývají technické údaje).
 
 Domluvíme si, kde a jak si notebook předat; když mi ho přivezete do Modřan, bude to nejlepší.
 
-# Co škola dostane?
-
-Na notebooku bude Linux (konkrétně kUbuntu 20.04). Je zdarma a legálně, má dobrou podporu hardware a běhá svižně i na starších strojích. Jeho součástí je https://cs.libreoffice.org/[LibreOffice] a https://www.ubuntu.cz/desktop/vlastnosti/[spousta dalšího software], speciálně pro školy instalujeme ještě Microsoft Teams a Zoom. Vše je v češtině.
