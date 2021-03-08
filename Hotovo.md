@@ -1,1 +1,1 @@
-[Přehled zde](https://github.com/eudoxos/skoly/issues?q=label%3Anotebook+)
+[Přehled přesunut sem](https://github.com/eudoxos/skoly/issues?q=label%3Anotebook+)
