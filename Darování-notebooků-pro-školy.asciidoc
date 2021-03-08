@@ -4,7 +4,7 @@ Máte doma či ve firmě notebook mladší 10 let, který nevyužíváte? Může
 
 Nabízím zajištění techické stránky, tj. „revitalizaci“ notebooku, při zachování bezpečnosti Vašich dat, případně i další předání škole.
 
-https://github.com/eudoxos/skoly/wiki/Hotovo[Prohlédněte si, co mi už prošlo rukama].
+https://github.com/eudoxos/skoly/issues?q=label%3Anotebook+[Prohlédněte si, co mi už prošlo rukama].
 
 # Je můj notebook ještě k něčemu?
 
