@@ -2,8 +2,7 @@
 
   * Intel i5 2core 2.6GHz, 4GB RAM
 
-  ![lenovo-edge-e431](https://user-images.githubusercontent.com/1029876/110234181-574d4300-7f29-11eb-8dac-33ec0f335ac1.png)
-
+  
 * HP ProBook 4510s (2009)
 
   * Intel Celeron 2core 1.8GHz, 4GB RAM
