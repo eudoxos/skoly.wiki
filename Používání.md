@@ -7,3 +7,4 @@ Jde zejména o vytvoření hlavního uživatelského účtu, který má administ
 
 * Notebooky není (obvykle) třeba vypínat, zavřením víka se uspí. 
 * Spoustu software lze doinstalovat z appstore (např. Chrome, Spotify, ...)
+* Můžete využít na počítač existující nápovědu, pro další pomoc najdete odkazy zde: https://www.ubuntu.cz/komunita/
