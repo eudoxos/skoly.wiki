@@ -35,8 +35,8 @@ Zkopírujte si z počítače vše potřebné (to je ideální; pokud to máme ud
 
 * Má-li notebook starší disk (rotační), bude každopádně vyměněn; starý disk můžu
 
-  * bezpečně zlikvidovat, aby z něj data už nikdo nepřečetl (kladivem); nebo
-  * vrátit (s adaptérem na USB ho můžete dál používat jako externí disk)
+** bezpečně zlikvidovat, aby z něj data už nikdo nepřečetl (kladivem, vrtačkou); nebo
+** vrátit (s adaptérem na USB ho můžete dál používat jako externí disk)
 
 * Novější SSD (nerotační) disky lze bezpečně celkově smazat a dál používat.
 
