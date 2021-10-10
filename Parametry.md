@@ -21,11 +21,11 @@ Všechny notebooky mají
 * minimálně 2 procesorová jádra a 2GB RAM
 * SSD disk (obvykle 120GB, po výměně staršího)
 * wifi
-* kameru
+* kameru (není-li uvedeno jinak)
 * mikrofon
 * reproduktory
 * nabíječku (adaptér)
 
-Klávesnice má české popisky, není-li v detailech notebooku uvedeno jinak.
+Klávesnice má české popisky (není-li v detailech notebooku uvedeno jinak).
 
 Podle modelu notebooku si případně vyhledejte parametry jako velikost, hmotnost, rozhraní (HDMI, Ethernet, ...).
