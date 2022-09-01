@@ -2,7 +2,7 @@ Pro informace o hardwaru a omezeních konkrétního notebooku se podívejte do [
 
 # Software
 
-Na všech notebookách běží Linux (Ubuntu 20.04), který je zdarma a legální, svižný, funkční i na starších strojích.
+Na notebooky se instaluje [Linux Mint](https://linuxmint.com/) 21 s prostředím Cinnamon; je zdarma a legální, svižný, funkční i na starších strojích. (Zpočátku se instaloval Ubuntu Linux 20.04 s prostředím Plasma.)
 
 Veškeré programy jsou v češtině. Předinstalované jsou zejména:
 
@@ -12,7 +12,7 @@ Veškeré programy jsou v češtině. Předinstalované jsou zejména:
 * Zoom
 * [spousta dalšího](https://www.ubuntu.cz/desktop/vlastnosti/)
 
-Další programy lze [doinstalovat](https://www.ubuntu.cz/desktop/).
+Další programy lze [doinstalovat](https://www.linuxmint.com/documentation.php).
 
 # Hardware
 
